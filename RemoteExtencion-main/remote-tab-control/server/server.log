@@ -1,0 +1,259 @@
+2026-10-29 23:35:57,407 [INFO] Servidor iniciando en ws://0.0.0.0:8080
+2026-10-29 23:35:58,291 [INFO] Panel móvil disponible en el puerto 8081
+2026-10-29 23:35:58,292 [INFO] Abrí esto en el navegador del móvil: http://192.168.2.188:8081
+2026-10-29 23:35:58,294 [INFO] server listening on 0.0.0.0:8080
+2026-10-29 23:36:01,226 [INFO] connection open
+2026-10-29 23:36:01,229 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:36:01,230 [INFO] connection closed
+2026-10-29 23:36:17,571 [INFO] connection open
+2026-10-29 23:36:17,574 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:36:17,576 [INFO] connection closed
+2026-10-29 23:36:25,216 [INFO] connection open
+2026-10-29 23:36:25,218 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:36:25,219 [INFO] connection closed
+2026-10-29 23:36:41,569 [INFO] connection open
+2026-10-29 23:36:41,571 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:36:41,572 [INFO] connection closed
+2026-10-29 23:36:49,228 [INFO] connection open
+2026-10-29 23:36:49,229 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:36:49,230 [INFO] connection closed
+2026-10-29 23:37:01,269 [INFO] connection open
+2026-10-29 23:37:01,276 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:01,382 [INFO] connection closed
+2026-10-29 23:37:02,465 [INFO] connection open
+2026-10-29 23:37:02,471 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:02,591 [INFO] connection closed
+2026-10-29 23:37:04,248 [INFO] connection open
+2026-10-29 23:37:04,265 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:04,381 [INFO] connection closed
+2026-10-29 23:37:05,569 [INFO] connection open
+2026-10-29 23:37:05,574 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:05,575 [INFO] connection closed
+2026-10-29 23:37:13,227 [INFO] connection open
+2026-10-29 23:37:13,229 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:13,230 [INFO] connection closed
+2026-10-29 23:37:29,579 [INFO] connection open
+2026-10-29 23:37:29,581 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:29,581 [INFO] connection closed
+2026-10-29 23:37:30,526 [INFO] connection open
+2026-10-29 23:37:30,537 [INFO] Director conectado: Móvil
+2026-10-29 23:37:31,849 [INFO] connection open
+2026-10-29 23:37:31,855 [INFO] Director conectado: Móvil
+2026-10-29 23:37:37,229 [INFO] connection open
+2026-10-29 23:37:37,230 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:37,232 [INFO] connection closed
+2026-10-29 23:37:53,565 [INFO] connection open
+2026-10-29 23:37:53,566 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:37:53,567 [INFO] connection closed
+2026-10-29 23:38:04,904 [INFO] connection open
+2026-10-29 23:38:04,906 [INFO] Receptor conectado: PC Director (eab3bde0)
+2026-10-29 23:38:04,907 [INFO] Director conectado: PC Director
+2026-10-29 23:38:09,252 [INFO] connection closed
+2026-10-29 23:38:09,252 [INFO] Director desconectado: Móvil
+2026-10-29 23:38:09,281 [INFO] connection open
+2026-10-29 23:38:09,310 [INFO] Director conectado: Móvil
+2026-10-29 23:38:17,568 [INFO] connection open
+2026-10-29 23:38:17,570 [WARNING] Registro rechazado: clave incorrecta
+2026-10-29 23:38:17,571 [INFO] connection closed
+2026-10-29 23:38:24,589 [INFO] connection open
+2026-10-29 23:38:24,598 [INFO] Receptor conectado: (sin nombre) (1c0c75f3)
+2026-10-29 23:38:28,920 [INFO] connection closed
+2026-10-29 23:38:28,921 [INFO] Director desconectado: Móvil
+2026-10-29 23:38:28,950 [INFO] connection open
+2026-10-29 23:38:28,955 [INFO] Director conectado: Móvil
+2026-10-29 23:38:30,669 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:38:44,470 [INFO] Orden enviada a 1c0c75f3: youtube.com
+2026-10-29 23:39:06,899 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:09,159 [INFO] Comando 'tab_close' de Móvil a 1c0c75f3
+2026-10-29 23:39:09,459 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:11,009 [INFO] Comando 'tab_reload' de Móvil a 1c0c75f3
+2026-10-29 23:39:11,482 [INFO] Comando 'tab_reload' de Móvil a 1c0c75f3
+2026-10-29 23:39:11,650 [INFO] Comando 'tab_reload' de Móvil a 1c0c75f3
+2026-10-29 23:39:11,753 [INFO] Comando 'tab_reload' de Móvil a 1c0c75f3
+2026-10-29 23:39:12,739 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:13,030 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:13,790 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:14,072 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:22,470 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:22,769 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:30,159 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:30,449 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:31,230 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:31,519 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:31,880 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:32,161 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:33,529 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:33,840 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:42,471 [INFO] Comando 'tab_mute' de Móvil a 1c0c75f3
+2026-10-29 23:39:42,759 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:45,182 [INFO] Comando 'tab_activate' de Móvil a 1c0c75f3
+2026-10-29 23:39:45,479 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:39:47,099 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:48,309 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:48,970 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:50,620 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:52,019 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:53,643 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:54,353 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:55,090 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:55,455 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:56,279 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:39:57,050 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:40:14,000 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:40:14,699 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:40:15,730 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:40:16,850 [INFO] Comando 'media' de Móvil a 1c0c75f3
+2026-10-29 23:40:17,939 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:40:20,080 [INFO] Orden enviada a 1c0c75f3: youtube.com
+2026-10-29 23:40:21,409 [INFO] Orden enviada a 1c0c75f3: youtube.com
+2026-10-29 23:40:21,589 [INFO] Orden enviada a 1c0c75f3: youtube.com
+2026-10-29 23:40:21,739 [INFO] Orden enviada a 1c0c75f3: youtube.com
+2026-10-29 23:40:23,139 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:40:24,776 [INFO] Comando 'tab_close' de Móvil a 1c0c75f3
+2026-10-29 23:40:25,189 [INFO] Comando 'tab_close' de Móvil a 1c0c75f3
+2026-10-29 23:40:25,190 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:40:25,539 [INFO] Comando 'tab_close' de Móvil a 1c0c75f3
+2026-10-29 23:40:25,839 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:40:25,959 [INFO] Comando 'tab_close' de Móvil a 1c0c75f3
+2026-10-29 23:40:26,259 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:40:26,649 [INFO] Comando 'tab_close' de Móvil a 1c0c75f3
+2026-10-29 23:40:26,999 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:40:53,159 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:41:00,594 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:41:02,558 [INFO] Comando 'tabs_list' de Móvil a 1c0c75f3
+2026-10-29 23:41:31,147 [INFO] connection closed
+2026-10-29 23:41:31,147 [INFO] Receptor desconectado: (sin nombre)
+2026-10-29 23:41:43,059 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:41:48,299 [INFO] Comando 'tab_close' de Móvil a PC Director
+2026-10-29 23:41:48,599 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:41:52,329 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:41:53,828 [INFO] Orden enviada a PC Director: youtube.com
+2026-10-29 23:42:09,918 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:42:22,707 [INFO] connection open
+2026-10-29 23:42:22,791 [INFO] Director conectado: Panel PC
+2026-10-29 23:42:24,969 [INFO] Comando 'tabs_list' de Panel PC a PC Director
+2026-10-29 23:42:26,207 [INFO] Comando 'tabs_list' de Panel PC a PC Director
+2026-10-29 23:42:37,433 [INFO] connection rejected (426 Upgrade Required)
+2026-10-29 23:42:37,448 [INFO] connection closed
+2026-10-29 23:42:37,464 [INFO] connection rejected (426 Upgrade Required)
+2026-10-29 23:42:37,493 [INFO] connection closed
+2026-10-29 23:42:42,418 [INFO] connection closed
+2026-10-29 23:42:42,419 [INFO] Director desconectado: Móvil
+2026-10-29 23:42:43,486 [INFO] connection open
+2026-10-29 23:42:43,500 [INFO] Director conectado: Móvil
+2026-10-29 23:42:43,789 [INFO] connection closed
+2026-10-29 23:42:43,790 [INFO] Director desconectado: Móvil
+2026-10-29 23:42:43,807 [INFO] connection open
+2026-10-29 23:42:43,813 [INFO] Director conectado: Móvil
+2026-10-29 23:42:55,466 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:42:56,058 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:42:58,688 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:42:59,488 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:43:01,319 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:43:41,137 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:43:45,677 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:43:49,603 [INFO] Comando 'tab_reload' de Móvil a PC Director
+2026-10-29 23:43:49,625 [INFO] connection closed
+2026-10-29 23:43:49,626 [INFO] Director desconectado: Panel PC
+2026-10-29 23:43:49,689 [INFO] connection open
+2026-10-29 23:43:49,695 [INFO] Director conectado: Panel PC
+2026-10-29 23:43:52,107 [INFO] Comando 'tab_reload' de Móvil a PC Director
+2026-10-29 23:43:52,126 [INFO] connection closed
+2026-10-29 23:43:52,126 [INFO] Director desconectado: Panel PC
+2026-10-29 23:43:52,173 [INFO] connection open
+2026-10-29 23:43:52,180 [INFO] Director conectado: Panel PC
+2026-10-29 23:43:52,368 [INFO] Comando 'tab_reload' de Móvil a PC Director
+2026-10-29 23:43:52,386 [INFO] connection closed
+2026-10-29 23:43:52,387 [INFO] Director desconectado: Panel PC
+2026-10-29 23:43:52,435 [INFO] connection open
+2026-10-29 23:43:52,443 [INFO] Director conectado: Panel PC
+2026-10-29 23:43:52,547 [INFO] Comando 'tab_reload' de Móvil a PC Director
+2026-10-29 23:43:52,564 [INFO] connection closed
+2026-10-29 23:43:52,565 [INFO] Director desconectado: Panel PC
+2026-10-29 23:43:52,615 [INFO] connection open
+2026-10-29 23:43:52,624 [INFO] Director conectado: Panel PC
+2026-10-29 23:43:52,687 [INFO] Comando 'tab_reload' de Móvil a PC Director
+2026-10-29 23:43:52,704 [INFO] connection closed
+2026-10-29 23:43:52,704 [INFO] Director desconectado: Panel PC
+2026-10-29 23:43:52,753 [INFO] connection open
+2026-10-29 23:43:52,763 [INFO] Director conectado: Panel PC
+2026-10-29 23:43:53,677 [INFO] Comando 'tab_close' de Móvil a PC Director
+2026-10-29 23:43:53,704 [INFO] connection closed
+2026-10-29 23:43:53,704 [INFO] Director desconectado: Panel PC
+2026-10-29 23:43:53,987 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:43:55,387 [INFO] Comando 'tab_activate' de Móvil a PC Director
+2026-10-29 23:43:55,709 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:43:55,978 [INFO] Comando 'tab_activate' de Móvil a PC Director
+2026-10-29 23:43:56,348 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:06,235 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:07,688 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:09,648 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:14,777 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:17,668 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:20,608 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:21,557 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:22,400 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:23,048 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:23,367 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:23,518 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:24,878 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:26,248 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:26,853 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:27,437 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:32,758 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:34,268 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:35,158 [INFO] Comando 'tab_activate' de Móvil a PC Director
+2026-10-29 23:44:35,447 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:35,657 [INFO] Comando 'tab_activate' de Móvil a PC Director
+2026-10-29 23:44:35,948 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:36,218 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:36,729 [INFO] Comando 'tab_activate' de Móvil a PC Director
+2026-10-29 23:44:37,017 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:37,268 [INFO] Comando 'tab_activate' de Móvil a PC Director
+2026-10-29 23:44:37,538 [INFO] Comando 'tab_activate' de Móvil a PC Director
+2026-10-29 23:44:37,538 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:37,857 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:39,048 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:39,798 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:40,590 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:43,011 [INFO] Comando 'media' de Móvil a PC Director
+2026-10-29 23:44:52,847 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:53,307 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:44:53,537 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:45:04,693 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:45:07,357 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:45:08,341 [INFO] Comando 'tabs_list' de Móvil a PC Director
+2026-10-29 23:45:30,217 [INFO] connection closed
+2026-10-29 23:45:30,219 [INFO] Director desconectado: Móvil
+2026-10-29 23:45:30,277 [INFO] connection closed
+2026-10-29 23:45:30,277 [INFO] Director desconectado: Móvil
+2026-10-29 23:57:00,720 [INFO] connection closed
+2026-10-29 23:57:00,720 [INFO] Receptor desconectado: PC Director
+2026-10-29 23:57:00,721 [INFO] Director desconectado: PC Director
+2026-12-13 20:00:55,043 [INFO] Servidor iniciando en ws://0.0.0.0:8080
+2026-12-13 20:00:55,944 [INFO] Panel móvil disponible en el puerto 8081
+2026-12-13 20:00:55,944 [INFO] Abrí esto en el navegador del móvil: http://192.168.2.188:8081
+2026-12-13 20:00:55,947 [INFO] server listening on 0.0.0.0:8080
+2026-12-13 20:01:06,630 [INFO] Servidor iniciando en ws://0.0.0.0:8080
+2026-12-13 20:01:07,312 [INFO] connection open
+2026-12-13 20:01:07,319 [INFO] Receptor conectado: PC Director (89bcd4ba)
+2026-12-13 20:01:07,319 [INFO] Director conectado: PC Director
+2026-12-13 20:01:07,492 [INFO] Panel móvil disponible en el puerto 8081
+2026-12-13 20:01:07,492 [INFO] Abrí esto en el navegador del móvil: http://192.168.2.188:8081
+2026-12-13 20:01:09,829 [INFO] connection open
+2026-12-13 20:01:09,899 [INFO] Director conectado: Panel PC
+2026-12-13 20:01:23,278 [INFO] Comando 'media' de Panel PC a PC Director
+2026-12-13 20:01:24,216 [INFO] Comando 'media' de Panel PC a PC Director
+2026-12-13 20:01:25,750 [INFO] Comando 'tabs_list' de Panel PC a PC Director
+2026-12-13 20:01:28,598 [INFO] Comando 'tab_activate' de Panel PC a PC Director
+2026-12-13 20:01:29,336 [INFO] Comando 'tabs_list' de Panel PC a PC Director
+2026-12-13 20:01:30,822 [INFO] Comando 'tab_mute' de Panel PC a PC Director
+2026-12-13 20:01:31,089 [INFO] Comando 'tabs_list' de Panel PC a PC Director
+2026-12-13 20:01:36,062 [INFO] Comando 'tab_mute' de Panel PC a PC Director
+2026-12-13 20:01:36,323 [INFO] Comando 'tabs_list' de Panel PC a PC Director
+2026-12-13 20:01:37,846 [INFO] Comando 'tab_reload' de Panel PC a PC Director
+2026-12-13 20:01:43,215 [INFO] connection closed
+2026-12-13 20:01:43,216 [INFO] Director desconectado: Panel PC
+2026-12-13 20:20:56,165 [INFO] connection closed
+2026-12-13 20:20:56,166 [INFO] Receptor desconectado: PC Director
+2026-12-13 20:20:56,167 [INFO] Director desconectado: PC Director
